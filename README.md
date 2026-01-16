@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm themooss, a Flutter developer.
+I'm themoss0, a Flutter developer.
 
 I create various projects for my own needs and beyond.
 
