@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+I'm themooss, a Flutter developer.
+
+I create various projects for my own needs and beyond.
+
+If I find an idea interesting, I bring it to release.
+
+My primary tech stack is Flutter, but my repositories also use Python.
 <!--
 **themooss/themooss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
